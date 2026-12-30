@@ -1,4 +1,4 @@
-# Heterogeneous geographic generalisability of machine learning models for meropenem resistance prediction in Klebsiella pneumoniae
+# Machine Learning Models for Meropenem Resistance Prediction in Klebsiella pneumoniae Vary in Performance Across Held-Out Geographic Regions
 
 Authors: Samson Samuel Ikhayere (ORCID 0009-0003-9533-2314), Ejiakhila Amelia Omono (ORCID 0009-0001-9407-1226). University of Benin, Benin City, Nigeria.
 
